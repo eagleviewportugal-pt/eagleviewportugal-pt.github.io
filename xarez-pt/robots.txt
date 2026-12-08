@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://xarez.pt/sitemap.xml

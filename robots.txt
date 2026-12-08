@@ -2,5 +2,6 @@ User-agent: *
 Allow: /
 Disallow: /demo/
 Disallow: /delgados/
+Disallow: /xarez-pt/
 
 Sitemap: https://eagleviewportugal.com/sitemap.xml
