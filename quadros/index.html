@@ -204,7 +204,7 @@ details p{color:var(--soft);padding-bottom:18px;max-width:52ch;font-size:15px}
   </div></section>
 
   <section class="neg" id="negocios"><div class="in">
-    <img src="f/restaurante.jpg" alt="Sala de restaurante com mesa de madeira e parede branca" loading="lazy">
+    <img src="f/negocios.jpg" alt="Quadro com uma ilha do Alqueva vista do céu na parede de uma sala de refeições" loading="lazy">
     <div>
       <h2 class="d">Para alojamentos e restaurantes</h2>
       <p>Quartos, salas de pequeno-almoço, receções. Envie-nos as medidas das paredes e quantos quadros quer, e fazemos uma proposta com as fotografias que combinam com o espaço.</p>
@@ -302,7 +302,7 @@ function ver(){
  $('cor').innerHTML=C.map((x,i)=>`<button aria-label="Moldura ${x[1].toLowerCase()}" aria-pressed="${e.c===i}" style="background:${x[2]}"></button>`).join('');
  [...$('cor').children].forEach((b,i)=>b.onclick=()=>{e.c=i;ver()});$('corn').textContent=c[1];
  document.querySelectorAll('[data-v]').forEach(b=>b.setAttribute('aria-pressed',b.dataset.v===e.v));
- const P=$('palco'),src=`g/${f[0]}.jpg`;
+ const P=$('palco'),src=`g/${f[0]}.jpg),url(t/${f[0]}.jpg`;
  if(e.v==='quadro'){
   P.innerHTML='';const pw=P.clientWidth,ph=P.clientHeight,box=Math.min(pw*.78/tot,ph*.72/h);
   const W=tot*box,H=h*box,fr=mold?Math.max(6,box*2.2):0;
