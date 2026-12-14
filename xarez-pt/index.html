@@ -254,8 +254,8 @@ footer .cred:hover img{opacity:1}
   </div>
   <div>
    <dl class="dl">
-    <div><dt data-i="d1">Hoje</dt><dd id="hoje">Hoje das 11h–18h</dd></div>
-    <div><dt data-i="d2">Pôr do sol</dt><dd id="psol">O sol põe-se às 17:09</dd></div>
+    <div><dt data-i="d1">Hoje</dt><dd id="hoje">Aberto agora, até às 18h</dd></div>
+    <div><dt data-i="d2">Pôr do sol</dt><dd id="psol">O sol põe-se às 17:10</dd></div>
     <div><dt>Google</dt><dd><a href="https://search.google.com/local/reviews?placeid=ChIJmyng5N41Fw0R8yCeN8BlYLE" target="_blank" rel="noopener" data-i="d5">4,6 de 5 · 557 avaliações</a></dd></div>
     <div><dt data-i="d3">Telefone</dt><dd><a href="tel:+351266557052">266 557 052</a></dd></div>
     <div><dt data-i="d4">Morada</dt><dd><a href="https://www.google.com/maps/search/?api=1&amp;query=Xarez+Monsaraz" target="_blank" rel="noopener">Rua de Santiago 33, Monsaraz</a></dd></div>
@@ -355,16 +355,16 @@ footer .cred:hover img{opacity:1}
    <p class="txt" data-i="r_p">Escolha o dia, a hora e quantas pessoas. O Xarez confirma por telefone ou mensagem.</p>
    <a class="tel" href="tel:+351266557052">266 557 052</a>
    <p class="pq" data-i="r_ch">Chamada para a rede fixa nacional.</p>
-   <ul class="hor" id="hor"><li class=""><span>Segunda</span><span>11h–18h</span></li><li class="hoje"><span>Terça</span><span>11h–18h</span></li><li class=""><span>Quarta</span><span>11h–16h</span></li><li class=""><span>Quinta</span><span>Encerrado</span></li><li class=""><span>Sexta</span><span>11h–18h</span></li><li class=""><span>Sábado</span><span>11h–15h · 18h–22h</span></li><li class=""><span>Domingo</span><span>11h–18h</span></li></ul>
+   <ul class="hor" id="hor"><li class="hoje"><span>Segunda</span><span>11h–18h</span></li><li class=""><span>Terça</span><span>11h–18h</span></li><li class=""><span>Quarta</span><span>11h–16h</span></li><li class=""><span>Quinta</span><span>Encerrado</span></li><li class=""><span>Sexta</span><span>11h–18h</span></li><li class=""><span>Sábado</span><span>11h–15h · 18h–22h</span></li><li class=""><span>Domingo</span><span>11h–18h</span></li></ul>
    <p class="pq" data-i="r_hn">Horário de época baixa. No verão o horário alarga.</p>
   </div>
   <form class="form" onsubmit="return enviar(event)">
    <div class="row2">
-    <div><label for="fd" data-i="f_d">Dia</label><input type="date" id="fd" required="" min="2026-12-08"></div>
+    <div><label for="fd" data-i="f_d">Dia</label><input type="date" id="fd" required="" min="2026-12-14"></div>
     <div><label for="fp" data-i="f_p">Pessoas</label><select id="fp"><option>1</option><option selected="">2</option><option>3</option><option>4</option><option>5</option><option>6</option><option>7</option><option>8</option><option value="9+">9+</option></select></div>
    </div>
    <label data-i="f_h">Hora</label>
-   <div class="chips" id="fh"><button type="button" class="chip  ">11:00</button><button type="button" class="chip  ">11:30</button><button type="button" class="chip  ">12:00</button><button type="button" class="chip  ">12:30</button><button type="button" class="chip  ">13:00</button><button type="button" class="chip  ">13:30</button><button type="button" class="chip  ">14:00</button><button type="button" class="chip  ">14:30</button><button type="button" class="chip  ">15:00</button></div>
+   <div class="chips" id="fh"><button type="button" class="chip  ">11:00</button><button type="button" class="chip  ">11:30</button><button type="button" class="chip  ">12:00</button><button type="button" class="chip  ">12:30</button><button type="button" class="chip  ">13:00</button><button type="button" class="chip  ">13:30</button><button type="button" class="chip  ">14:00</button><button type="button" class="chip  ">14:30</button><button type="button" class="chip  ">15:00</button><button type="button" class="chip  ">15:30</button><button type="button" class="chip ouro ">16:00</button><button type="button" class="chip ouro ">16:30</button><button type="button" class="chip  ">17:00</button></div>
    <label data-i="f_z">Onde prefere</label>
    <div class="chips" id="fz">
     <button type="button" class="chip on" data-z="esp" data-i="z1">Esplanada</button>
@@ -380,7 +380,7 @@ footer .cred:hover img{opacity:1}
    <input type="text" id="fsite" tabindex="-1" autocomplete="off" aria-hidden="true" style="position:absolute;left:-9999px;width:1px;height:1px;opacity:0">
    <label for="fo"><span data-i="f_o">Observações</span> <span data-i="f_op">(opcional)</span></label>
    <textarea id="fo" rows="3" maxlength="500" placeholder="Ex.: cadeira de bebé, aniversário, alergias ou intolerâncias"></textarea>
-   <div class="dica" id="dica" style="display: none;"></div>
+   <div class="dica" id="dica" style="display: block;">Nesse dia o sol põe-se às 17:10. As horas a castanho apanham o pôr do sol na esplanada.</div>
    <button class="btn" type="submit" data-i="f_b">Pedir reserva</button>
    <div class="ok" id="ok"></div>
   </form>
@@ -423,6 +423,8 @@ en:{fer:'Closed for holidays. We reopen on 8 February.',ferA:'Holidays from 7 Ja
 es:{fer:'Cerrado por vacaciones. Reabrimos el 8 de febrero.',ferA:'Vacaciones del 7 de enero al 7 de febrero. Cerrado el 25 de diciembre y el 1 de enero.',ferd:'Ese día estamos de vacaciones (del 7 de enero al 7 de febrero). Elija otro día.',dias:['Domingo','Lunes','Martes','Miércoles','Jueves','Viernes','Sábado'],fech:'Cerrado',hojeA:'Abierto ahora, hasta las {f}',hojeD:'Abre hoy a las {a}',hojeH:'Hoy de {h}',hojeF:'Hoy está cerrado',hojeJ:'Ya ha cerrado por hoy',solp:'El sol se pone a las {h}',ok:'Solicitud enviada. Xarez confirmará por teléfono o mensaje.',okm:' También le hemos enviado un email con el resumen.',semh:'Elija la hora.',erro:'No se ha podido enviar. Llame al +351 266 557 052.',env:'Enviando…',fechado:'Ese día Xarez está cerrado. Elija otro día.',sol:'Ese día el sol se pone a las {h}. Las horas en marrón lo ven desde la terraza.',grupo:'Para grupos de 9 o más, llame al 266 557 052.'}};
 
 const H={0:[[11,18]],1:[[11,18]],2:[[11,18]],3:[[11,16]],4:[],5:[[11,18]],6:[[11,15],[18,22]]};
+
+const HR=Object.assign({},H,{6:[[11,15],[18.5,22]]});
 let L='pt';
 
 function lang(l){L=l;document.documentElement.lang=l;document.getElementById('fo').placeholder=T[l].f_oph||T.pt.f_oph;document.querySelectorAll('[data-i]').forEach(e=>{const v=T[l][e.dataset.i];e.innerHTML=v!==undefined?v:T.pt[e.dataset.i]});document.querySelectorAll('.lg button').forEach(b=>b.classList.toggle('on',b.dataset.l===l));ementa();horario();hoje();horas();dica();sol();if(typeof CR!=='undefined')ordemCr()}
@@ -454,7 +456,7 @@ function hoje(){const n=lisboa(),h=n.getHours()+n.getMinutes()/60,p=H[n.getDay()
 
 let HORA=null;
 function diaSel(){const v=document.getElementById('fd').value;return v?new Date(v+'T12:00:00'):null}
-function horas(){const d=diaSel();const box=document.getElementById('fh');if(!d){box.innerHTML='';return}const sl=[];(H[d.getDay()]||[]).forEach(([a,b])=>{for(let h=a*60;h<=b*60-60;h+=30)sl.push(h)});
+function horas(){const d=diaSel();const box=document.getElementById('fh');if(!d){box.innerHTML='';return}const sl=[];(HR[d.getDay()]||[]).forEach(([a,b])=>{for(let h=a*60;h<=b*60-60;h+=30)sl.push(h)});
  if(!sl.length){box.innerHTML='';return}
  const sp=hhmm(porSol(d)).split(':');const sm=+sp[0]*60+ +sp[1];
  const lab=h=>String(Math.floor(h/60)).padStart(2,'0')+':'+(h%60?'30':'00');
